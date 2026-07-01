@@ -1,0 +1,249 @@
+:root{
+    --purple-900:#2D1B4E;
+    --purple-800:#3C2266;
+    --purple-700:#4E2D8C;
+    --purple-600:#6B3FA0;
+    --purple-500:#8B5CF6;
+    --pink-600:#DB2777;
+    --pink-500:#EC4899;
+    --pink-400:#F472B6;
+    --pink-100:#FCE7F3;
+    --lavender-50:#FAF5FF;
+    --lavender-100:#F3E8FF;
+    --peach-100:#FDE3D3;
+    --peach-500:#F08A5D;
+    --lilac-100:#E9D8FD;
+    --lilac-500:#9F6BD6;
+    --mint-100:#D4F4E2;
+    --mint-500:#34A878;
+    --gold-100:#FDECC8;
+    --gold-500:#E5A52C;
+    --ink:#2D1B4E;
+    --gray-600:#6B6478;
+    --gray-300:#E4DBF0;
+    --white:#FFFFFF;
+    --shadow-sm: 0 4px 14px rgba(76,34,102,0.08);
+    --shadow-md: 0 12px 30px rgba(76,34,102,0.12);
+    --radius-lg: 24px;
+    --radius-md: 16px;
+    --radius-pill: 999px;
+    --font-display:'Poppins', sans-serif;
+    --font-body:'Nunito', sans-serif;
+
+
+/* ===================================
+   HEADER
+=================================== */
+
+.header{
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: rgba(243,232,255,.95);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--gray-300);
+}
+
+.header-inner{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    height:84px;
+    gap:24px;
+}
+
+/* ===================================
+   LOGO
+=================================== */
+
+.logo{
+    display:flex;
+    align-items:center;
+    gap:14px;
+    flex-shrink:0;
+}
+
+.logo-mark{
+    width:52px;
+    height:52px;
+    border-radius:50%;
+    overflow:hidden;
+    flex-shrink:0;
+}
+
+.logo-mark img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+}
+
+.logo-chip{
+    width:38px;
+    height:38px;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    border-radius:50%;
+
+    background:linear-gradient(
+        135deg,
+        #BA7CDE,
+        #C757B8,
+        #6B3FA0
+    );
+
+    box-shadow:0 6px 16px rgba(107,63,160,.25);
+}
+
+.logo-chip i{
+    color:#fff;
+    font-size:17px;
+}
+
+.logo-text{
+    display:flex;
+    flex-direction:column;
+    line-height:1.05;
+}
+
+.logo-text .l1{
+    font-family:var(--font-display);
+    color:var(--purple-700);
+    font-size:1.1rem;
+    font-weight:700;
+}
+
+.logo-text .l2{
+    font-family:var(--font-display);
+    color:var(--purple-700);
+    font-size:1.1rem;
+    font-weight:700;
+}
+
+/* ===================================
+   MENU
+=================================== */
+
+.nav{
+    display:flex;
+    align-items:center;
+    gap:36px;
+}
+
+.nav a{
+    font-weight:600;
+    font-size:15px;
+    color:var(--purple-700);
+    position:relative;
+    padding-bottom:6px;
+    transition:.3s;
+}
+
+.nav a:hover{
+    color:var(--pink-600);
+}
+
+.nav a.active::after{
+    content:"";
+    position:absolute;
+    left:0;
+    bottom:-3px;
+    width:100%;
+    height:3px;
+    border-radius:10px;
+
+    background:linear-gradient(
+        90deg,
+        #C757B8,
+        #6B3FA0
+    );
+}
+
+/* ===================================
+   BOTÕES
+=================================== */
+
+.header-actions{
+    display:flex;
+    align-items:center;
+    gap:14px;
+}
+
+.btn{
+    display:inline-flex;
+    align-items:center;
+    gap:10px;
+
+    padding:14px 26px;
+
+    border-radius:999px;
+
+    font-family:var(--font-display);
+    font-weight:600;
+    font-size:15px;
+
+    transition:.3s;
+}
+
+.btn:hover{
+    transform:translateY(-2px);
+}
+
+.btn-primary{
+
+    color:#fff;
+
+    background:linear-gradient(
+        135deg,
+        #BA7CDE 0%,
+        #C757B8 55%,
+        #6B3FA0 100%
+    );
+
+    box-shadow:0 10px 25px rgba(107,63,160,.30);
+}
+
+.btn-primary:hover{
+
+    transform:translateY(-3px);
+
+    box-shadow:0 15px 35px rgba(107,63,160,.45);
+}
+
+.btn img{
+    width:18px;
+    height:18px;
+}
+
+/* ===================================
+   MENU MOBILE
+=================================== */
+
+.nav-toggle{
+    display:none;
+    flex-direction:column;
+    gap:5px;
+    padding:6px;
+}
+
+.nav-toggle span{
+    width:24px;
+    height:2.5px;
+    border-radius:2px;
+    background:var(--purple-700);
+}
+
+.nav-toggle.open span:nth-child(1){
+    transform:translateY(7px) rotate(45deg);
+}
+
+.nav-toggle.open span:nth-child(2){
+    opacity:0;
+}
+
+.nav-toggle.open span:nth-child(3){
+    transform:translateY(-7px) rotate(-45deg);
+}
+}
